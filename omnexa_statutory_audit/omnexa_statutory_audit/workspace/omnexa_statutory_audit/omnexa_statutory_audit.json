@@ -6,19 +6,96 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "list",
+ "icon": "review",
  "is_hidden": 1,
  "label": "Statutory Audit",
  "links": [
-  {"hidden": 0, "is_query_report": 0, "label": "Engagements", "link_count": 0, "onboard": 0, "type": "Card Break"},
-  {"hidden": 0, "is_query_report": 0, "label": "Audit Engagement", "link_count": 0, "link_to": "Audit Engagement", "link_type": "DocType", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "Audit Opinion Draft", "link_count": 0, "link_to": "Audit Opinion Draft", "link_type": "DocType", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "Balances", "link_count": 0, "onboard": 0, "type": "Card Break"},
-  {"hidden": 0, "is_query_report": 0, "label": "Audit Balance Snapshot", "link_count": 0, "link_to": "Audit Balance Snapshot", "link_type": "DocType", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "Audit Finding", "link_count": 0, "link_to": "Audit Finding", "link_type": "DocType", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "Audit Evidence", "link_count": 0, "link_to": "Audit Evidence", "link_type": "DocType", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "General Ledger", "link_count": 0, "link_to": "General Ledger", "link_type": "Report", "onboard": 0, "type": "Link"},
-  {"hidden": 0, "is_query_report": 0, "label": "General Journal", "link_count": 0, "link_to": "General Journal", "link_type": "Report", "onboard": 0, "type": "Link"}
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Engagements",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Audit Engagement",
+   "link_count": 0,
+   "link_to": "Audit Engagement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Audit Opinion Draft",
+   "link_count": 0,
+   "link_to": "Audit Opinion Draft",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Balances",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Audit Balance Snapshot",
+   "link_count": 0,
+   "link_to": "Audit Balance Snapshot",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Audit Finding",
+   "link_count": 0,
+   "link_to": "Audit Finding",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Audit Evidence",
+   "link_count": 0,
+   "link_to": "Audit Evidence",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "General Ledger",
+   "link_count": 0,
+   "link_to": "General Ledger",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "General Journal",
+   "link_count": 0,
+   "link_to": "General Journal",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
  ],
  "modified": "2026-04-15 02:30:00",
  "modified_by": "Administrator",
@@ -28,7 +105,8 @@
  "owner": "Administrator",
  "public": 0,
  "roles": [],
- "sequence_id": 9.0,
+ "sequence_id": 12.01,
  "shortcuts": [],
- "title": "Statutory Audit"
+ "title": "Statutory Audit",
+ "parent_page": "Compliance & Audit"
 }
