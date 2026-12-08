@@ -6,9 +6,44 @@
  "docstatus": 0,
  "doctype": "Report",
  "filters": [
-  {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company", "reqd": 1, "width": "180px"},
-  {"fieldname": "fiscal_year", "fieldtype": "Link", "label": "Fiscal Year", "options": "Fiscal Year", "width": "140px"},
-  {"fieldname": "audit_engagement", "fieldtype": "Link", "label": "Audit Engagement", "options": "Audit Engagement", "width": "180px"}
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1,
+   "width": "180px"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "label": "Fiscal Year",
+   "options": "Fiscal Year",
+   "width": "140px"
+  },
+  {
+   "fieldname": "audit_engagement",
+   "fieldtype": "Link",
+   "label": "Audit Engagement",
+   "options": "Audit Engagement",
+   "width": "180px"
+  }
  ],
  "is_standard": "Yes",
  "module": "Omnexa Statutory Audit",
@@ -16,5 +51,14 @@
  "ref_doctype": "Audit Engagement",
  "report_name": "Audit Working Paper Pack",
  "report_type": "Script Report",
- "roles": [{"role": "System Manager"}, {"role": "Desk User"}]
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "modified": "2026-12-08 00:00:00.000000",
+ "modified_by": "Administrator"
 }

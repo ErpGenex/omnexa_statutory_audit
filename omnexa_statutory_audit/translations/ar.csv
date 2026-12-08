@@ -1,10 +1,11 @@
-Access denied. Only General Manager and Audit Supervisor can access Statutory Audit.,Access denied. Only General Manager and Audit Supervisor can access Statutory Audit.
+Access denied. Only General Manager and Audit Supervisor can access Statutory Audit.,الوصول denied. فقط عام مدير و تدقيق مشرف يمكن وصول Statutory تدقيق.
 Accounting,المحاسبة
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Actions,إجراءات
+Activity,النشاط
 Administrator,المسؤول
-Adverse,Adverse
+Adverse,ضائر
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
 All,الكل
@@ -28,7 +29,7 @@ Audit Alert Register,سجل تنبيه تدقيق
 Audit Balance Snapshot,لقطة أرصدة التدقيق
 Audit Balance Snapshot Register,سجل لقطة أرصدة التدقيق
 Audit Engagement,ارتباط التدقيق
-Audit Engagement must belong to the same company.,يجب أن ينتمي ارتباط التدقيق لنفس الشركة.
+Audit Engagement must belong to the same company.,يجب أن ارتباط التدقيق ينتمي إلى نفس شركة.
 Audit Engagement Register,سجل ارتباط التدقيق
 Audit Engagement Summary,ملخص ارتباط التدقيق
 Audit Evidence,أدلة التدقيق
@@ -37,7 +38,7 @@ Audit Evidence Summary,ملخص أدلة التدقيق
 Audit Exception Register,سجل الاستثناءات
 Audit Exception Register Register,سجل سجل الاستثناءات
 Audit Finding,نتيجة التدقيق
-Audit Finding must belong to the same company.,يجب أن ينتمي نتيجة التدقيق لنفس الشركة.
+Audit Finding must belong to the same company.,يجب أن نتيجة التدقيق ينتمي إلى نفس شركة.
 Audit Finding Register,سجل نتيجة التدقيق
 Audit Finding Summary,ملخص نتيجة التدقيق
 Audit Investigation,تحقيق تدقيق
@@ -53,15 +54,15 @@ Audited Balance,Audited Balance
 Balance Comparison,Balance Comparison
 Balance Sheet,الميزانية العمومية
 Balance Snapshot,الرصيد لقطة
-Balance Snapshot must belong to the same company.,يجب أن ينتمي الرصيد لقطة لنفس الشركة.
+Balance Snapshot must belong to the same company.,يجب أن رصيد لقطة ينتمي إلى نفس شركة.
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
 Banking,مصرفي
 Billing & collections,الفوترة والتحصيل
-Book Balance,Book Balance
+Book Balance,Book الرصيد
 Bookings & registration,الحجوزات والتسجيل
 BOQ,جدول الكميات
 Branch,الفرع
-Branch must belong to the same company.,يجب أن ينتمي الفرع لنفس الشركة.
+Branch must belong to the same company.,يجب أن الفرع ينتمي إلى نفس شركة.
 Budget & cost control,الميزانية وضبط التكلفة
 Buy,المشتريات
 CAM & recoveries,المصاريف المشتركة والاستردادات
@@ -73,11 +74,11 @@ Car Rental,تأجير السيارات
 Card Break,قسم
 Chart,مخطط
 Chart of Accounts,دليل الحسابات
-Cleared,Cleared
+Cleared,مسوّى
 Closed,مغلق
 Closed On,مغلق في
-Closure Note,Closure Note
-Closure Note is required when finding is Closed.,Closure Note is required when finding is Closed.
+Closure Note,الإغلاق ملاحظة
+Closure Note is required when finding is Closed.,الإغلاق ملاحظة هو مطلوب عند finding هو مغلق.
 Commission Accrual,استحقاق العمولات
 Commission Schedule,جدول العمولات
 Company,الشركة
@@ -126,8 +127,8 @@ Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
 Digital Channel,رقمي قناة
-Dimension 1,Dimension 1
-Dimension 2,Dimension 2
+Dimension 1,بُعد 1
+Dimension 2,بُعد 2
 Disclaimer,Disclaimer
 Document,مستند
 Documents & Integration,المستندات والتكامل
@@ -163,7 +164,7 @@ Evidence type,دليل النوع
 Executive Dashboard,لوحة المدير التنفيذية
 Explore this workspace,استكشف مساحة العمل
 Factoring,التخصيم
-False Positive,False Positive
+False Positive,خطأ إيجابي
 Field PWA,تطبيق الميدان
 Fieldwork,Fieldwork
 File URL,ملف URL
@@ -179,14 +180,14 @@ Finance Workcenter,مركز عمل المالية
 Finding Owner,نتيجة المالك
 Finding Title,نتيجة العنوان
 Findings,النتائج
-Fiscal Year,Fiscal Year
+Fiscal Year,مالي السنة
 Fixed Assets,الأصول الثابتة
 Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
 GL,GL
 GL Account,حساب GL
-GL Account must belong to the same company.,يجب أن ينتمي حساب GL لنفس الشركة.
+GL Account must belong to the same company.,يجب أن حساب GL ينتمي إلى نفس شركة.
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
 Governance Overview,نظرة عامة على الحوكمة
@@ -211,9 +212,9 @@ Inventory Low Stock Items,أصناف منخفضة المخزون
 Inventory Reorder Needed,أصناف تحتاج إعادة طلب
 Inventory Stock Items,أصناف المخزون
 Investigating,Investigating
-Investigation,Investigation
-Investigation owner,Investigation owner
-Issued,Issued
+Investigation,التحقيق
+Investigation owner,التحقيق المالك
+Issued,صادر
 Item,الصنف
 Items,أصناف
 Journal Entry,قيد يومية
@@ -258,21 +259,22 @@ Omnexa Statutory Audit Document Summary,Omnexa Statutory Audit Document Summary
 Omnexa Stock Settings,إعدادات مخزون Omnexa
 Open,مفتوح
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Opened On,Opened On
+Opened On,مفتوح في
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
 Operations Desk,عمليات المكتب
 Opinion,رأي
 Opinion Text,Opinion Text
-Opinion Text is required before issuing the draft.,Opinion Text is required before issuing the draft.
+Opinion Text is required before issuing the draft.,رأي Text هو مطلوب قبل issuing مسودة.
 Opinion Type,نوع رأي
-Optional numeric parameter used by some rules.,Optional numeric parameter used by some rules.
+Optional numeric parameter used by some rules.,اختياري numeric معامل مستخدم بواسطة بعض القواعد.
 Other,أخرى
 Overdue,متأخر
 Overview,نظرة عامة
 Owner,المالك
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
 Payroll,رواتب
@@ -281,7 +283,7 @@ Pending,قيد الانتظار
 PENDING_APPROVAL,قيد الموافقة
 Permit Milestone,معلم التصريح
 Plan,الخطة
-Planning,Planning
+Planning,تخطيط
 Platform & Administration,المنصة والإدارة
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
 PMC Leasing Mandate,تفويض تأجير
@@ -322,7 +324,7 @@ RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
 Recommendation,التوصية
-Reference DocType,Reference Doc Type
+Reference DocType,نوع المرجع Doc
 Reference Document,المرجع مستند
 Reference Note,المرجع ملاحظة
 Refresh,تحديث
@@ -366,16 +368,16 @@ Security,الأمان
 Sell,المبيعات
 Services,الخدمات
 Set File URL or Reference Note for evidence.,تعيين ملف URL أو المرجع ملاحظة لـ دليل .
-Set when closing investigation,Set when closing investigation
+Set when closing investigation,تعيين عند إغلاق التحقيق
 Settings,الإعدادات
 Severity,الشدة
 Shortcut,اختصار
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
-"Stable identifier used by the engine, e.g. invoice_duplicate","Stable identifier used by the engine, e.g. invoice_duplicate"
+"Stable identifier used by the engine, e.g. invoice_duplicate","Stable معرّف مستخدم بواسطة engine , e . g . فاتورة مكرر"
 Status,الحالة
 Statutory Audit,المراجعة القانونية
-Statutory Audit Workcenter,Statutory Audit Workcenter
+Statutory Audit Workcenter,Statutory تدقيق مركز العمل
 Stock,المخزون
 Subcontract,مقاول باطن
 Submit,إرسال
@@ -387,7 +389,7 @@ Task List,قائمة المهام
 Tenant (Customer),المستأجر (العميل)
 This Month,هذا الشهر
 This Week,هذا الأسبوع
-Timeline and Ownership,Timeline and Ownership
+Timeline and Ownership,الخط الزمني و Ownership
 Timezone,المنطقة الزمنية
 Title,العنوان
 Today,اليوم
