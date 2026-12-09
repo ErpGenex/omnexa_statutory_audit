@@ -4,9 +4,13 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class AuditEvidence(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="AUDIT-", digits=5)
 	def validate(self):
 		self._validate_company_consistency()
 		self._validate_reference()
