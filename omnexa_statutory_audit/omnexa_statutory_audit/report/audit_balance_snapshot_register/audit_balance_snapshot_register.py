@@ -20,7 +20,7 @@ def execute(filters=None):
 		{"label": _("Audit Engagement"), "fieldname": "audit_engagement", "fieldtype": "Link", "width": 120},
 		{"label": _("Company"), "fieldname": "company", "fieldtype": "Link", "width": 120},
 		{"label": _("Branch"), "fieldname": "branch", "fieldtype": "Link", "width": 120},
-		{"label": _("GL Account"), "fieldname": "gl_account", "fieldtype": "Link", "width": 120},
+		{"label": _("Chart of Account"), "fieldname": "gl_account", "fieldtype": "Link", "width": 120},
 		{"label": _("Variance Amount"), "fieldname": "variance_amount", "fieldtype": "Currency", "width": 120}
 	]
 	return columns, data

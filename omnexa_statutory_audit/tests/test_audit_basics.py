@@ -64,7 +64,7 @@ class TestStatutoryAuditBasics(FrappeTestCase):
 	def _make_gl(self, company):
 		return frappe.get_doc(
 			{
-				"doctype": "GL Account",
+				"doctype": "Chart of Account",
 				"company": company,
 				"account_number": f"9{frappe.generate_hash(length=5)
 	}",

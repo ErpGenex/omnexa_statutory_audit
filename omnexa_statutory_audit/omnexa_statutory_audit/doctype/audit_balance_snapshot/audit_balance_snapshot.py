@@ -19,7 +19,7 @@ class AuditBalanceSnapshot(Document):
 			frappe.throw(_("Audit Engagement must belong to the same company."), title=_("Validation"))
 
 	def _validate_account_company(self):
-		account_company = frappe.db.get_value("GL Account", self.gl_account, "company")
+		account_company = frappe.db.get_value("Chart of Account", self.gl_account, "company")
 		if account_company and account_company != self.company:
 			frappe.throw(_("GL Account must belong to the same company."), title=_("Validation"))
 

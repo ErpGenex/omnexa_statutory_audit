@@ -70,7 +70,7 @@ _REMOVED_SECTIONS = [
 			("DocType", "Sales Invoice", "Sales Invoice"),
 			("DocType", "Payment Entry", "Payment Entry"),
 			("DocType", "Journal Entry", "Journal Entry"),
-			("DocType", "GL Account", "GL Account"),
+			("DocType", "Chart of Account", "Chart of Account"),
 			("DocType", "Cost Center", "Cost Center"),
 		],
 	),
